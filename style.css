@@ -1,0 +1,225 @@
+/*
+ * Skyeng landing page styles
+ *
+ * This stylesheet defines the look and feel of the simplified Skyeng homepage.
+ * It uses a clean, modern aesthetic with plenty of whitespace and
+ * responsive layouts for both mobile and desktop devices. All colors and
+ * typography choices are chosen to improve readability for Uzbek‑language
+ * content while echoing the feel of the original site.
+ */
+
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  color: #1f2d3d;
+  background: #ffffff;
+}
+
+/* Navigation bar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 5%;
+  background: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar .logo {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #4a90e2;
+  text-decoration: none;
+}
+
+.navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.navbar li {
+  position: relative;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #1f2d3d;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.navbar a:hover {
+  color: #4a90e2;
+}
+
+/* Hero section */
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 120px 5% 80px;
+  background: linear-gradient(135deg, #0080ff, #66ccff);
+  color: #ffffff;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 0 0 10px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  margin: 0;
+  opacity: 0.9;
+}
+
+/* Statistics */
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  padding: 60px 5%;
+  background: #f5f8fa;
+  color: #1f2d3d;
+}
+
+.stat {
+  text-align: center;
+  max-width: 200px;
+}
+
+.stat .number {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.stat p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #5f6a78;
+}
+
+/* Call‑to‑action section */
+.cta {
+  text-align: center;
+  padding: 60px 5%;
+  background: #ffffff;
+  color: #1f2d3d;
+}
+
+.cta h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.cta p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  color: #5f6a78;
+}
+
+.cta form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.cta input[type="text"],
+.cta input[type="email"],
+.cta input[type="tel"] {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: 1rem;
+  border: 1px solid #d0d7de;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.cta label {
+  display: flex;
+  align-items: center;
+  font-size: 0.9rem;
+  color: #5f6a78;
+  cursor: pointer;
+}
+
+.cta label input {
+  margin-right: 8px;
+}
+
+.cta button {
+  padding: 14px 28px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+  background: linear-gradient(135deg, #8e2de2, #4a00e0);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.cta button:hover {
+  background: linear-gradient(135deg, #4a00e0, #8e2de2);
+}
+
+.cta small {
+  display: block;
+  margin-top: 20px;
+  font-size: 0.8rem;
+  color: #7b8a99;
+}
+
+/* Footer */
+footer {
+  background: #f5f8fa;
+  padding: 40px 5%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #5f6a78;
+  font-size: 0.9rem;
+}
+
+footer a {
+  color: #4a90e2;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive layout for larger screens */
+@media (min-width: 768px) {
+  .cta form {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .cta input[type="text"],
+  .cta input[type="email"],
+  .cta input[type="tel"] {
+    flex: 1;
+  }
+
+  .cta button {
+    flex: 0 0 auto;
+  }
+}
